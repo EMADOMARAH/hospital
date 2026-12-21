@@ -2,6 +2,14 @@
 
 A Flutter prototype with separate workflows for people seeking a bed and hospitals managing availability.
 
+## Screen previews
+
+These previews were reconstructed from the Flutter widgets and bundled assets. Spacing and typography may differ on a device.
+
+| [User departments](lib/modules/User/user_home/user_home.dart) | [Hospital departments](lib/modules/Hospital/hospital_home/hospital_home.dart) |
+| :---: | :---: |
+| <img src="docs/screens/user_home.png" width="235" alt="User departments"> | <img src="docs/screens/hospital_home.png" width="235" alt="Hospital departments"> |
+
 ## How it works
 
 Hospital accounts can add, edit and delete beds. The patient flow lists hospitals and offers a booking action. Dio sends reservation changes to the backend, including the action that ends a reservation.
